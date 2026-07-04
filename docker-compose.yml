@@ -1,0 +1,19 @@
+services:
+  web:
+    container_name: faridabd-web
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        ORG_NAME: "faridabd"
+        ORG_TAGLINE: "Cloud Computing Project"
+        ORG_MISSION: "Belajar Docker dan Cloud Computing"
+        ORG_VISION: "Menjadi lebih mahir dalam DevOps"
+        ORG_FOUNDED: "2026"
+        ORG_MEMBERS: "1"
+        ORG_DIVISION: "1"
+        ORG_EMAIL: "faridabd@cloud.com"
+        ORG_LOCATION: "Indonesia"
+    ports:
+      - "8201:80"
+    restart: unless-stopped
